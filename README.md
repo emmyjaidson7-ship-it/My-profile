@@ -1,66 +1,17 @@
-
 # Hi, I'm Emmanuel Osayande Omonjade 👋
 
-### Cybersecurity Enthusiast | Networking | Technology | Chemical Engineering
+I'm a cybersecurity student in Cambridge, England, with a background in chemical engineering. I build hands-on labs in Linux, networking and access control and document what I tested, what worked and what the evidence shows.
 
-Welcome to my GitHub profile!
+## Featured project
 
-I'm Emmanuel Osayande Omonjade, based in Cambridge, England. I have a multidisciplinary background in **Chemical Engineering and Technology**, with a growing passion for **Cybersecurity, Networking, and Information Technology**.
+**[Linux Fundamentals Lab](https://github.com/emmyjaidson7-ship-it/linux-fundamentals-lab)** · I used a Kali Linux VM to inspect system resources, test IP and hostname reachability, and document packet loss and latency.
 
-I enjoy exploring how technology works, solving technical challenges, and continuously developing practical skills. My journey into cybersecurity is driven by curiosity, a commitment to continuous learning, and the ambition to build secure and reliable digital environments.
+## What I'm working on
 
-## 🚀 What I'm Currently Learning
+- Practising Linux command-line diagnostics and network troubleshooting.
+- Building simulated networks in Cisco Packet Tracer and working towards CCNA.
+- Exploring roles in security operations, network security and cyber risk.
 
-- Network Administration and Network Fundamentals
-- IP Addressing, Subnetting, and Network Configuration
-- Linux Administration and Command-Line Operations
-- Cybersecurity Fundamentals and Security Principles
-- Network Security and Vulnerability Assessment
-- Practical cybersecurity through virtual labs and hands-on exercises
+Outside tech, I enjoy football and building home labs.
 
-## 🛠️ Skills & Tools
-
-**Technical Skills**
-- Networking Fundamentals
-- IP Addressing and Subnetting
-- Linux Fundamentals
-- Cybersecurity Fundamentals
-- Network Troubleshooting
-- IT Infrastructure and Security Concepts
-
-**Tools & Technologies**
-- Kali Linux
-- Wireshark
-- Cisco Packet Tracer
-- pfSense
-- VirtualBox
-- Linux Command Line
-
-## 🎯 My Goals
-
-- Build a strong foundation in networking and cybersecurity.
-- Develop practical skills through hands-on labs and real-world projects.
-- Work towards industry-recognised certifications, including **CCNA**.
-- Develop expertise in network engineering and security operations.
-- Grow into a skilled Cybersecurity Professional, with an interest in roles such as **Network Engineer, SOC Analyst, and GRC Analyst**.
-- Contribute to open-source projects and collaborate with the wider technology community.
-
-## 💡 Fun Fact
-
-I have a background in Chemical Engineering, but my curiosity for technology has taken me on an exciting journey into Cybersecurity. I enjoy learning how different systems work, experimenting with technology, and challenging myself to understand something new every day.
-
-Outside technology, I enjoy football, exploring finance, and building new ideas.
-
-## 📫 How to Reach Me
-
-- **Location:** Cambridge, England 🇬🇧
-- **Email:** emmyjaidson7@gmail.com
-- **LinkedIn:** www.linkedin.com/in/emmanuel-omonjade-053722183
-
-
-
----
-
-**"Continuous learning, practical experience, and consistency are the foundations of growth."**
-
-Thanks for visiting my profile! Feel free to explore my repositories and connect with me. 🤝
+[Connect with me on LinkedIn](https://www.linkedin.com/in/emmanuel-omonjade-053722183/)
